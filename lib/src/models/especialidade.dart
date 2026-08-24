@@ -9,3 +9,4 @@ class Especialidade {
     required this.descricao,
   });
 }
+  
